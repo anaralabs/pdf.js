@@ -150,23 +150,6 @@ pdfjs-printing-not-ready = Kemenn: N'hall ket bezañ moullet ar restr PDF rak n'
 
 ## Tooltips and alt text for side panel toolbar buttons
 
-pdfjs-toggle-sidebar-button =
-    .title = Diskouez/kuzhat ar varrenn gostez
-pdfjs-toggle-sidebar-notification-button =
-    .title = Trec'haoliñ ar varrenn-gostez (ur steuñv pe stagadennoù a zo en teul)
-pdfjs-toggle-sidebar-button-label = Diskouez/kuzhat ar varrenn gostez
-pdfjs-document-outline-button =
-    .title = Diskouez steuñv an teul (daouglikit evit brasaat/bihanaat an holl elfennoù)
-pdfjs-document-outline-button-label = Sinedoù an teuliad
-pdfjs-attachments-button =
-    .title = Diskouez ar c'henstagadurioù
-pdfjs-attachments-button-label = Kenstagadurioù
-pdfjs-layers-button =
-    .title = Diskouez ar gwiskadoù (daou-glikañ evit adderaouekaat an holl gwiskadoù d'o stad dre ziouer)
-pdfjs-layers-button-label = Gwiskadoù
-pdfjs-thumbs-button =
-    .title = Diskouez ar melvennoù
-pdfjs-thumbs-button-label = Melvennoù
 pdfjs-findbar-button =
     .title = Klask e-barzh an teuliad
 pdfjs-findbar-button-label = Klask
@@ -176,18 +159,14 @@ pdfjs-additional-layers = Gwiskadoù ouzhpenn
 
 # Variables:
 #   $page (Number) - the page number
-pdfjs-thumb-page-title =
-    .title = Pajenn { $page }
-# Variables:
-#   $page (Number) - the page number
 pdfjs-thumb-page-canvas =
     .aria-label = Melvenn ar bajenn { $page }
 
 ## Find panel button title and messages
 
 pdfjs-find-input =
-    .title = Klask
     .placeholder = Klask e-barzh an teuliad
+    .title = Klask
 pdfjs-find-previous-button =
     .title = Kavout an tamm frazenn kent o klotañ ganti
 pdfjs-find-previous-button-label = Kent
@@ -260,9 +239,19 @@ pdfjs-editor-highlight-button =
     .title = Sklerijennañ
 pdfjs-editor-highlight-button-label = Sklerijennañ
 pdfjs-highlight-floating-button1 =
-    .title = Sklerijennañ
     .aria-label = Sklerijennañ
+    .title = Sklerijennañ
 pdfjs-highlight-floating-button-label = Sklerijennañ
+pdfjs-editor-signature-button =
+    .title = Ouzhpennañ ur sinadur
+pdfjs-editor-signature-button-label = Ouzhpennañ ur sinadur
+
+## Remove button for the various kind of editor.
+
+pdfjs-editor-remove-stamp-button =
+    .title = Dilemel ar skeudenn
+pdfjs-editor-remove-signature-button =
+    .title = Dilemel ar sinadur
 
 ##
 
@@ -277,6 +266,18 @@ pdfjs-editor-stamp-add-image-button =
 pdfjs-editor-stamp-add-image-button-label = Ouzhpennañ ur skeudenn
 # This refers to the thickness of the line used for free highlighting (not bound to text)
 pdfjs-editor-free-highlight-thickness-input = Tevded
+pdfjs-editor-signature-add-signature-button =
+    .title = Ouzhpennañ ur sinadur nevez
+pdfjs-editor-signature-add-signature-button-label = Ouzhpennañ ur sinadur nevez
+# Used on the button to use an already saved signature.
+# Variables:
+#   $description (String) - a string describing/labeling the signature.
+pdfjs-editor-add-saved-signature-button =
+    .title = Sinadur enrollet: { $description }
+pdfjs-editor-comments-sidebar-close-button =
+    .aria-label = Serriñ ar varrenn gostez
+    .title = Serriñ ar varrenn gostez
+pdfjs-editor-comments-sidebar-close-button-label = Serriñ ar varrenn gostez
 
 ## Alt-text dialog
 
@@ -317,7 +318,171 @@ pdfjs-editor-new-alt-text-error-close-button = Serriñ
 
 ## Image alt-text settings
 
-pdfjs-editor-alt-text-settings-delete-model-button = Dilemel
-pdfjs-editor-alt-text-settings-download-model-button = Pellgargañ
-pdfjs-editor-alt-text-settings-downloading-model-button = O pellgargañ…
 pdfjs-editor-alt-text-settings-close-button = Serriñ
+
+## Accessibility labels (announced by screen readers) for objects added to the editor.
+
+pdfjs-editor-freetext-added-alert = Testenn ouzhpennet
+pdfjs-editor-ink-added-alert = Tresadenn ouzhpennet
+pdfjs-editor-stamp-added-alert = Skeudenn ouzhpennet
+pdfjs-editor-signature-added-alert = Sinadur ouzhpennet
+
+## "Annotations removed" bar
+
+pdfjs-editor-undo-bar-message-freetext = Testenn dilamet
+pdfjs-editor-undo-bar-message-ink = Tresadenn dilamet
+pdfjs-editor-undo-bar-message-stamp = Skeudenn dilamet
+pdfjs-editor-undo-bar-message-signature = Sinadur dilamet
+pdfjs-editor-undo-bar-message-comment = Evezhiadenn dilamet
+pdfjs-editor-undo-bar-undo-button =
+    .title = Dizober
+pdfjs-editor-undo-bar-undo-button-label = Dizober
+pdfjs-editor-undo-bar-close-button =
+    .title = Serriñ
+pdfjs-editor-undo-bar-close-button-label = Serriñ
+
+## Add a signature dialog
+
+pdfjs-editor-add-signature-dialog-title = Ouzhpennañ ur sinadur
+
+## Tab names
+
+pdfjs-editor-add-signature-image-button = Skeudenn
+    .title = Skeudenn
+
+## Tab panels
+
+pdfjs-editor-add-signature-draw-placeholder = Tresit ho sinadur
+
+## Controls
+
+pdfjs-editor-add-signature-description-default-when-drawing = Sinadur
+pdfjs-editor-add-signature-clear-button-label = Diverkañ ar sinadur
+pdfjs-editor-add-signature-clear-button =
+    .title = Diverkañ ar sinadur
+pdfjs-editor-add-signature-save-checkbox = Enrollañ ar sinadur
+pdfjs-editor-add-signature-error-close-button = Serriñ
+
+## Dialog buttons
+
+pdfjs-editor-add-signature-cancel-button = Nullañ
+pdfjs-editor-add-signature-add-button = Ouzhpennañ
+
+## Comment popup
+
+pdfjs-editor-edit-comment-popup-button-label = Kemmañ an evezhiadenn
+pdfjs-editor-edit-comment-popup-button =
+    .title = Kemmañ an evezhiadenn
+
+##  Edit a comment dialog
+
+# An existing comment is edited
+pdfjs-editor-edit-comment-dialog-title-when-editing = Kemmañ an evezhiadenn
+# No existing comment
+pdfjs-editor-edit-comment-dialog-title-when-adding = Ouzhpennañ un evezhiadenn
+pdfjs-editor-edit-comment-dialog-save-button-when-adding = Ouzhpennañ
+pdfjs-editor-edit-comment-dialog-text-input =
+    .placeholder = Stagañ da skrivañ…
+pdfjs-editor-edit-comment-dialog-cancel-button = Nullañ
+
+## Edit a comment button in the editor toolbar
+
+pdfjs-editor-add-comment-button =
+    .title = Ouzhpennañ un evezhiadenn
+
+## The view manager is a sidebar displaying different views:
+##  - thumbnails;
+##  - outline;
+##  - attachments;
+##  - layers.
+## The thumbnails view is used to edit the pdf: remove/insert pages, ...
+
+pdfjs-toggle-views-manager-button1-label = Merañ ar pajennoù
+pdfjs-views-manager-sidebar =
+    .aria-label = Barrenn gostez
+pdfjs-views-manager-view-selector-button =
+    .title = Gwelioù
+pdfjs-views-manager-view-selector-button-label = Gwelioù
+pdfjs-views-manager-pages-title = Pajennoù
+pdfjs-views-manager-pages-option-label = Pajennoù
+pdfjs-views-manager-layers-option-label = Gwiskadoù
+pdfjs-views-manager-add-file-button =
+    .title = Ouzhpennañ ur restr
+pdfjs-views-manager-add-file-button-label = Ouzhpennañ ur restr
+# Variables:
+#   $count (Number) - the number of selected pages.
+pdfjs-views-manager-pages-status-action-label =
+    { $count ->
+        [one] { $count } diuzet
+        [two] { $count } diuzet
+        [few] { $count } diuzet
+        [many] { $count } diuzet
+       *[other] { $count } diuzet
+    }
+pdfjs-views-manager-pages-status-none-action-label = Diuzañ pajennoù
+pdfjs-views-manager-pages-status-action-button-label = Merañ
+pdfjs-views-manager-pages-status-copy-button-label = Eilañ
+pdfjs-views-manager-pages-status-cut-button-label = Troc’hañ
+pdfjs-views-manager-pages-status-delete-button-label = Dilemel
+pdfjs-views-manager-pages-status-export-selected-button-label = Ezporzhiañ an diuzad…
+# Variables:
+#   $count (Number) - the number of selected pages to be cut.
+pdfjs-views-manager-status-undo-cut-label =
+    { $count ->
+        [one] 1 bajenn troc’het
+        [two] { $count } bajenn troc’het
+        [few] { $count } fajenn troc’het
+        [many] { $count } fajenn troc’het
+       *[other] { $count } a bajennoù troc’het
+    }
+# Variables:
+#   $count (Number) - the number of selected pages to be copied.
+pdfjs-views-manager-pages-status-undo-copy-label =
+    { $count ->
+        [one] 1 bajenn eilet
+        [two] { $count } bajenn eilet
+        [few] { $count } fajenn eilet
+        [many] { $count } fajenn eilet
+       *[other] { $count } a bajennoù eilet
+    }
+# Variables:
+#   $count (Number) - the number of selected pages to be deleted.
+pdfjs-views-manager-pages-status-undo-delete-label =
+    { $count ->
+        [one] 1 bajenn dilamet
+        [two] { $count } bajenn dilamet
+        [few] { $count } fajenn dilamet
+        [many] { $count } fajenn dilamet
+       *[other] { $count } a bajennoù dilamet
+    }
+pdfjs-views-manager-status-undo-button-label = Dizober
+pdfjs-views-manager-status-done-button-label = Graet
+pdfjs-views-manager-status-close-button =
+    .title = Serriñ
+pdfjs-views-manager-status-close-button-label = Serriñ
+pdfjs-views-manager-paste-button-label = Pegañ
+pdfjs-views-manager-paste-button-before =
+    .title = Pegañ a-raok ar bajenn gentañ
+# Variables:
+#   $page (Number) - the page number after which the paste button is.
+pdfjs-views-manager-paste-button-after =
+    .title = Pegañ goude ar bajenn { $page }
+# Badge used to promote a new feature in the UI, keep it as short as possible.
+# It's spelled uppercase for English, but it can be translated as usual.
+pdfjs-new-badge-content = NEVEZ
+pdfjs-toggle-views-manager-button1 =
+    .title = Merañ ar pajennoù
+
+## Main menu for adding/removing signatures
+
+pdfjs-editor-delete-signature-button1 =
+    .title = Dilemel ar sinadur enrollet
+pdfjs-editor-delete-signature-button-label1 = Dilemel ar sinadur enrollet
+
+## Editor toolbar
+
+pdfjs-editor-add-signature-edit-button-label = Kemmañ an deskrivadur
+
+## Edit signature description dialog
+
+pdfjs-editor-edit-signature-dialog-title = Kemmañ an deskrivadur

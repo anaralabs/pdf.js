@@ -140,23 +140,6 @@ pdfjs-printing-not-ready = Xəbərdarlıq: PDF çap üçün tam yüklənməyib.
 
 ## Tooltips and alt text for side panel toolbar buttons
 
-pdfjs-toggle-sidebar-button =
-    .title = Yan Paneli Aç/Bağla
-pdfjs-toggle-sidebar-notification-button =
-    .title = Yan paneli çevir (sənəddə icmal/bağlamalar/laylar mövcuddur)
-pdfjs-toggle-sidebar-button-label = Yan Paneli Aç/Bağla
-pdfjs-document-outline-button =
-    .title = Sənədin eskizini göstər (bütün bəndləri açmaq/yığmaq üçün iki dəfə klikləyin)
-pdfjs-document-outline-button-label = Sənəd strukturu
-pdfjs-attachments-button =
-    .title = Bağlamaları göstər
-pdfjs-attachments-button-label = Bağlamalar
-pdfjs-layers-button =
-    .title = Layları göstər (bütün layları ilkin halına sıfırlamaq üçün iki dəfə klikləyin)
-pdfjs-layers-button-label = Laylar
-pdfjs-thumbs-button =
-    .title = Kiçik şəkilləri göstər
-pdfjs-thumbs-button-label = Kiçik şəkillər
 pdfjs-findbar-button =
     .title = Sənəddə Tap
 pdfjs-findbar-button-label = Tap
@@ -166,18 +149,14 @@ pdfjs-additional-layers = Əlavə laylar
 
 # Variables:
 #   $page (Number) - the page number
-pdfjs-thumb-page-title =
-    .title = Səhifə{ $page }
-# Variables:
-#   $page (Number) - the page number
 pdfjs-thumb-page-canvas =
     .aria-label = { $page } səhifəsinin kiçik vəziyyəti
 
 ## Find panel button title and messages
 
 pdfjs-find-input =
-    .title = Tap
     .placeholder = Sənəddə tap…
+    .title = Tap
 pdfjs-find-previous-button =
     .title = Bir öncəki uyğun gələn sözü tapır
 pdfjs-find-previous-button-label = Geri
@@ -226,3 +205,62 @@ pdfjs-password-invalid = Parol səhvdir. Bir daha yoxlayın.
 pdfjs-password-ok-button = Tamam
 pdfjs-password-cancel-button = Ləğv et
 pdfjs-web-fonts-disabled = Web Şriftlər söndürülüb: yerləşdirilmiş PDF şriftlərini istifadə etmək mümkün deyil.
+
+## Editing
+
+pdfjs-editor-highlight-button =
+    .title = Vurğula
+pdfjs-editor-highlight-button-label = Vurğula
+pdfjs-highlight-floating-button1 =
+    .aria-label = Vurğula
+    .title = Vurğula
+pdfjs-highlight-floating-button-label = Vurğula
+pdfjs-comment-floating-button =
+    .aria-label = Şərh yaz
+    .title = Şərh yaz
+pdfjs-comment-floating-button-label = Şərh əlavə et
+pdfjs-editor-comment-button =
+    .aria-label = Şərh
+    .title = Şərh
+pdfjs-editor-comment-button-label = Şərh
+pdfjs-editor-signature-button =
+    .title = İmza əlavə et
+
+## Alt-text dialog
+
+pdfjs-editor-alt-text-cancel-button = Ləğv et
+
+## Controls
+
+pdfjs-editor-add-signature-image-upload-error-description = Şəbəkə bağlantınızı yoxlayın və ya başqa təsviri yoxlayın.
+
+## Dialog buttons
+
+pdfjs-editor-add-signature-cancel-button = Ləğv et
+
+## Comment popup
+
+pdfjs-editor-delete-comment-popup-button =
+    .title = Şərhi sil
+pdfjs-show-comment-button =
+    .title = Şərhi göstər
+
+##  Edit a comment dialog
+
+# An existing comment is edited
+pdfjs-editor-edit-comment-dialog-title-when-editing = Şərhi düzəlt
+pdfjs-editor-edit-comment-dialog-cancel-button = Ləğv et
+
+## The view manager is a sidebar displaying different views:
+##  - thumbnails;
+##  - outline;
+##  - attachments;
+##  - layers.
+## The thumbnails view is used to edit the pdf: remove/insert pages, ...
+
+pdfjs-toggle-views-manager-button1-label = Səhifələri idarə et
+pdfjs-views-manager-sidebar =
+    .aria-label = Yan panel
+pdfjs-views-manager-pages-title = Səhifələr
+pdfjs-views-manager-attachments-title = Qoşmalar
+pdfjs-views-manager-pages-option-label = Səhifələr
